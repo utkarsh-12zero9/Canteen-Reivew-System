@@ -1,0 +1,15 @@
+node_modules
+.next
+.env.local
+.env*.local
+dist
+build
+*.log
+.DS_Store
+.vercel
+Project_Instructions.md
+.env
+AUTH_SETUP.md
+.env.local
+.env.local.example
+.env.example
